@@ -32,24 +32,24 @@ Sudoku has been a popular puzzle game completed using pen and paper. However, we
 
 
 ### Release plan
-Week 6: Planning and coding
-Week 7: Coding
-Week 8: Coding, then testing and feedback
-Week 9: Bug fixing, implement suggestions from testing
-Week 10: Final testing, feedback and bug fixing
-Week 11: Bug fixing and preparation for the release
+**Week 6:** Planning and coding  
+**Week 7:** Coding  
+**Week 8:** Coding, then testing and feedback  
+**Week 9:** Bug fixing, implement suggestions from testing  
+**Week 10:** Final testing, feedback and bug fixing  
+**Week 11:** Bug fixing and preparation for the release
 
-Iteration 1: Week 6 (Planning and coding)
-Iteration 2: Weeks 7-8 (Coding and initial testing)
-Iteration 3: Weeks 9-10 (Bug fixing, suggestion implementation and final testing)
-Iteration 4: Week 11 (Preparing for release)
+**Iteration 1:** Week 6 (Planning and coding)  
+**Iteration 2:** Weeks 7-8 (Coding and initial testing)  
+**Iteration 3:** Weeks 9-10 (Bug fixing, suggestion implementation and final testing)  
+**Iteration 4:** Week 11 (Preparing for release)
 
 ### Risks and mitigation strategies
-Risk: The game won’t be any better than existing versions of the game in terms of interface and ease of use.
-Mitigation strategy: Research other existing online Sudoku games to compare features.
+**Risk:** The game won’t be any better than existing versions of the game in terms of interface and ease of use.  
+**Mitigation strategy:** Research other existing online Sudoku games to compare features.
 
 ### Communication plans
-Slack for communication
+Slack for communication  
 Trello for project organisation
 
 ---
