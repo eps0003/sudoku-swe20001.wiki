@@ -1,7 +1,7 @@
 ### Project summary
-The main vision of this project is to develop a simple Sudoku computer for people of all age groups. The game will consist of all the original elements of Sudoku but packaged into a computer app with a convenient and easy to use interface. There will be a variety of puzzles to choose from ranging in difficulty.
+The main vision of this project is to develop a simple Sudoku computer game for people of all age groups. The game will consist of all the original elements of Sudoku but packaged into a computer app with a convenient and easy to use interface. There will be a variety of puzzles to choose from ranging in difficulty.
 
-* Game for people of all ages
+* For people of all ages
 * Desktop game
 * Will provide easy and convenient controls and user interface
 * Will provide puzzles of varying difficulty
@@ -21,6 +21,7 @@ Sudoku has been a popular puzzle game completed using pen and paper. However, we
 * Highlight incorrect cells on loss
 * Random puzzle generator
 * Solve button
+* Hint button
 
 ### Software development process
 1. Planning and design
