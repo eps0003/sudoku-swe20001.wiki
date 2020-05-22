@@ -1,4 +1,4 @@
-### Project summary
+## Project summary
 The main vision of this project is to develop a simple Sudoku computer game for people of all age groups. The game will consist of all the original elements of Sudoku but packaged into a computer app with a convenient and easy to use interface. There will be a variety of puzzles to choose from ranging in difficulty.
 
 * For people of all ages
@@ -6,15 +6,15 @@ The main vision of this project is to develop a simple Sudoku computer game for 
 * Will provide easy and convenient controls and user interface
 * Will provide puzzles of varying difficulty
 
-### Problem
+## Problem
 Sudoku has been a popular puzzle game completed using pen and paper. However, we have noticed there is a lack of computer-based Sudoku games that have intuitive and easy to use interfaces. That is why we have taken it upon ourselves to make a Sudoku computer game that can be used by anyone of any age group, regardless of their technical expertise.
 
-### Core features
+## Core features
 * Click on cells  to select them
 * Type a number to put the number in the cell
 * Detect win/loss
 
-### Extra features
+## Extra features
 * On-screen buttons for choosing a number
 * Keyboard support for moving the selected cell
 * Mark cells with numbers that could go in the cell
@@ -23,7 +23,7 @@ Sudoku has been a popular puzzle game completed using pen and paper. However, we
 * Solve button
 * Hint button
 
-### Software development process
+## Software development process
 1. Planning and design
 2. Implement the game and its features
 3. Testing and feedback
@@ -32,7 +32,7 @@ Sudoku has been a popular puzzle game completed using pen and paper. However, we
 6. Release
 
 
-### Release plan
+## Release plan
 **Week 6:** Planning and coding  
 **Week 7:** Coding  
 **Week 8:** Coding, then testing and feedback  
@@ -45,11 +45,11 @@ Sudoku has been a popular puzzle game completed using pen and paper. However, we
 **Iteration 3:** Weeks 9-10 (Bug fixing, suggestion implementation and final testing)  
 **Iteration 4:** Week 11 (Preparing for release)
 
-### Risks and mitigation strategies
+## Risks and mitigation strategies
 **Risk:** The game won’t be any better than existing versions of the game in terms of interface and ease of use.  
 **Mitigation strategy:** Research other existing online Sudoku games to compare features.
 
-### Communication plans
+## Communication plans
 Slack for communication  
 Trello for project organisation
 
