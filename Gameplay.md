@@ -7,8 +7,8 @@ Every time the player begins the game, he is provided with a random sudoku puzzl
 ## Need Help
 When the players feels like, they needs help to solve the puzzle, they can press C key on their keyboard to get a clue.
 
-## Puzzle Rest
-While solving the puzzle, if the players think that they have messed up the solution, they can press Backspace key to bring back the puzzle to its original unsolved state.
+## Reset Puzzle
+While solving the puzzle, if the players think that they have messed up the solution, they can press R key to bring back the puzzle to its original unsolved state, or press Backspace key to remove value from selected cell.
 
 ## Solve Indication
 When the puzzle is solved completely the users can no more interact with the game to solve the puzzle. Indicating they have successfully solved the puzzle
