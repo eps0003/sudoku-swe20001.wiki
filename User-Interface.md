@@ -8,6 +8,6 @@ The game screen has a minimalist design to bring the focus of the user just to t
 * Hover - To indicate mouse hover over the cells, the cells turn to grey in color.
 * Active - To indicate that the cell is selected, the cells turn coral in color.
 * Value - To differentiate between default value and user entered value they are separated by different font colors, i.e black and royal blue respectively.
-* Clear Screen - Users can clear screen by pressing backspace key.
+* Clear Screen - Users can clear screen by pressing Backspace key.
 * Get Clue - Users can get clue by pressing C key.
 * New Puzzle - Users can get new puzzle by pressing N key.
