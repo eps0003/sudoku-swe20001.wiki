@@ -52,6 +52,9 @@
 * GetIndex():- Converts coordinates to an 1-dimensional index value.
 * GetCellScreenPosition(Cell cell):- Gets a cell's screen position based on its dimensions.
 * CellContainsPoint(Cell cell, Point2D pt):- Checks whether a point lies within a cell.
+* Solve():- Solves the puzzle.
+* RevealClue():- Reveals one clue.
+* CellHasCorrectValue(Cell cell):- Checks whether a cell has correct value.
 
 ## TestCell.cs
 * TestHasValidValue(int value):- Tests whether a cell has a valid value.
@@ -73,3 +76,4 @@
 * TestInvalidCellIsNotDefaultValue():- Tests whether the an invalid cell is not a default value.
 * TestUserSetCellIsNotDefaultValue():- Tests whether the a cell set by user is not a default value.
 * TestValidNonUserSetCellIsDefaultValue():- Tests whether a valid cell not set by user is a default value.
+* TestIsSolve():- Tests whether the puzzle is solved.
