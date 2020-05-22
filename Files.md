@@ -1,26 +1,26 @@
-## Program.cs
-It controls the player actions during the deployment phase. It also handles user input for the deployment phase of the game. It Involves selecting ships, deploying shapes changing the direction of the ships to add, randomising  deployment, end then ending deployment.
-
 ## Cell.cs
- Cell.cs is used to create a single cell in the game.
+Cell.cs is used to create a single cell in the game.
 
 ## Grid.cs
-Grid.cs creates the complete grid of cells in the game,
+Grid.cs creates a single grid of cells in the game.
 
-## Puzzels.cs
- The battle phase is handled by DiscoveryController. Handles input during discovery phase of the Game.
+## Program.cs
+Program.cs is the main program, it is responsible for loading fonts and puzzles and creating game screen.
+
+## Puzzles.cs
+Puzzles.cs is responsible for managing the puzzles in a game i.e responsible for loading randomising and removing puzzles.
 
 ## PuzzleData.cs
-It controls the player actions during the deployment phase. It also handles user input for the deployment phase of the game. It Involves selecting ships, deploying shapes changing the direction of the ships to add, randomising  deployment, end then ending deployment.
+PuzzleData.cs is responsible for setting data for the puzzles and the solutions.
 
 ## Sudoku.cs
- The battle phase is handled by DiscoveryController. Handles input during discovery phase of the Game.
-
-## TestSudoku.cs
-It controls the player actions during the deployment phase. It also handles user input for the deployment phase of the game. It Involves selecting ships, deploying shapes changing the direction of the ships to add, randomising  deployment, end then ending deployment.
+Sudoku.cs is responsible for creating sudoku board for the game, setting specific puzzles, reseting puzzles to original state and updating the boards whenever the user performs certain action to solve the puzzle.
 
 ## TestCell.cs
- The battle phase is handled by DiscoveryController. Handles input during discovery phase of the Game.
+TestCell.cs is responsible for performing unit testing on Cell.cs.
 
 ## TestGrid.cs
- The battle phase is handled by DiscoveryController. Handles input during discovery phase of the Game.
+TestGrid.cs is responsible for performing unit testing on Grid.cs.
+
+## TestSudoku.cs
+TestSudoku.cs is responsible for performing unit testing on Sudoku.cs. 
