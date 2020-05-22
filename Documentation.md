@@ -54,22 +54,22 @@
 * CellContainsPoint(Cell cell, Point2D pt):- Checks whether a point lies within a cell.
 
 ## TestCell.cs
-* TestHasValidValue(int value):- Checks whether a cell has a valid value.
-* TestHasInvalidValue(int value):- Checks whether a cell has an invalid value.
+* TestHasValidValue(int value):- Tests whether a cell has a valid value.
+* TestHasInvalidValue(int value):- Tests whether a cell has an invalid value.
 
 ## TestGrid.cs
-* TestGetValidCell(int x, int y):- Checks whether a grid has a valid cell.
-* TestGetInvalidCell(int x, int y):- Checks whether a grid has an invalid cell.
-* TestSetValue(int x, int y, int value)- Checks the value set to a cell.
-* TestReset():- Checks reset for a grid.
+* TestGetValidCell(int x, int y):- Tests whether a grid has a valid cell.
+* TestGetInvalidCell(int x, int y):- Tests whether a grid has an invalid cell.
+* TestSetValue(int x, int y, int value)- Tests the value set to a cell.
+* TestReset():- Tests reset for a grid.
 
 ## TestSudoku.cs
-* TestIsSolvedWhenPuzzleIsComplete():- Checks the puzzle is solved when sudoku is complete.
-* TestIsSolvedWhenNoPuzzle():- Checks the puzzle is solved when there is no puzzle.
-* TestIsNotSolvedWhenPuzzleIsIncomplete():- Checks the puzzle is solved when sudoku is incomplete.
-* TestSelectCellSelectsCell():- Checks whether the cells are selected.
-* TestDeselectCellDeselectsCell():- Checks whether the cells are deselected.
-* TestResetClearsGrid():- Checks whether the sudoku board gets reset to original.
-* TestInvalidCellIsNotDefaultValue():- Checks whether the an invalid cell is not a default value.
-* TestUserSetCellIsNotDefaultValue():- Checks whether the a cell set by user is not a default value.
-* TestValidNonUserSetCellIsDefaultValue():- Checks whether a valid cell not set by user is a default value.
+* TestIsSolvedWhenPuzzleIsComplete():- Tests the puzzle is solved when sudoku is complete.
+* TestIsSolvedWhenNoPuzzle():- Tests the puzzle is solved when there is no puzzle.
+* TestIsNotSolvedWhenPuzzleIsIncomplete():- Tests the puzzle is solved when sudoku is incomplete.
+* TestSelectCellSelectsCell():- Tests whether the cells are selected.
+* TestDeselectCellDeselectsCell():- Tests whether the cells are deselected.
+* TestResetClearsGrid():- Tests whether the sudoku board gets reset to original.
+* TestInvalidCellIsNotDefaultValue():- Tests whether the an invalid cell is not a default value.
+* TestUserSetCellIsNotDefaultValue():- Tests whether the a cell set by user is not a default value.
+* TestValidNonUserSetCellIsDefaultValue():- Tests whether a valid cell not set by user is a default value.
