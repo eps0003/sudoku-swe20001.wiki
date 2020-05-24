@@ -4,6 +4,8 @@ Train your brain with Sudoku, a 2D logic-based, number placement game inspired b
 
 ### Team members
 **Yash:** Product Owner  
+
 **Priyam:** Team Lead
+
 **Jordan:** Team Member 
 
